@@ -9,6 +9,9 @@ and this project adheres to customized Semantic Versioning e.g.: `verawood-rg.1`
 [Unreleased]
 ************
 
+[release/verawood-rg.1] - 2026-12-08
+************************************
+
 Added:
 ======
 * add custom fonts loading from rg-branding-plugin (TEA-289)
